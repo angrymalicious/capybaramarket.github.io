@@ -4,14 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Capybara Market | Уютные вещи</title>
+    <meta name="description" content="Крафтовые свечи, ёлочные игрушки и декор ручной работы. Создаем атмосферу, в которую хочется возвращаться.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
-    <!-- Убедитесь, что файл style.css лежит в той же папке, что и index.html -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <header>
         <a href="index.html" class="logo">Capybara</a>
         <div class="nav-links">
@@ -31,45 +30,88 @@
         <button class="filter-btn active" onclick="filterProducts('all', event)">Все товары</button>
         <button class="filter-btn" onclick="filterProducts('candles', event)">Свечи</button>
         <button class="filter-btn" onclick="filterProducts('toys', event)">Елочные игрушки</button>
+        <button class="filter-btn" onclick="filterProducts('yarn', event)">Пряжа</button>
     </div>
 
     <div class="container">
         <div class="product-grid" id="productGrid">
-            
-            <!-- Товар 1 -->
+
             <div class="product-card" data-category="candles" onclick="window.location.href='product-1.html'">
                 <div class="product-image-wrapper">
-                    <img src="product-1/00.jpg" alt="Барашек Барбарисовый леденец">
+                    <img src="product-1/00.webp" alt="Барашек Барбарисовый леденец" loading="lazy">
                 </div>
-                <h3 class="product-title">Свеча "Барашек" Барбарисовый леденец</h3>
+                <h3 class="product-title">Свеча «Барашек» Барбарисовый леденец</h3>
                 <p class="product-price">400 ₽</p>
             </div>
-
-            <!-- Товар 2 -->
             <div class="product-card" data-category="candles" onclick="window.location.href='product-2.html'">
                 <div class="product-image-wrapper">
-                    <img src="product-2/00.jpg" alt="Барашек Пряный глинтвейн">
+                    <img src="product-2/00.webp" alt="Барашек Пряный глинтвейн" loading="lazy">
                 </div>
-                <h3 class="product-title">Свеча "Барашек" Пряный глинтвейн</h3>
+                <h3 class="product-title">Свеча «Барашек» Пряный глинтвейн</h3>
                 <p class="product-price">400 ₽</p>
             </div>
-
-            <!-- Товар 3 -->
             <div class="product-card" data-category="candles" onclick="window.location.href='product-3.html'">
                 <div class="product-image-wrapper">
-                    <img src="product-3/00.jpg" alt="Спил дерева Хвойный лес">
+                    <img src="product-3/00.webp" alt="Спил дерева Хвойный лес" loading="lazy">
                 </div>
-                <h3 class="product-title">Свеча "Спил дерева" Хвойный лес</h3>
+                <h3 class="product-title">Свеча «Спил дерева» Хвойный лес</h3>
                 <p class="product-price">400 ₽</p>
             </div>
-
-            <!-- Товар 4 -->
             <div class="product-card" data-category="candles" onclick="window.location.href='product-4.html'">
                 <div class="product-image-wrapper">
-                    <img src="product-4/00.jpg" alt="Апельсин Пряный глинтвейн">
+                    <img src="product-4/00.webp" alt="Апельсин Пряный глинтвейн" loading="lazy">
                 </div>
-                <h3 class="product-title">Свеча "Апельсин" Пряный глинтвейн</h3>
+                <h3 class="product-title">Свеча «Апельсин» Пряный глинтвейн</h3>
                 <p class="product-price">400 ₽</p>
+            </div>
+            <div class="product-card" data-category="candles" onclick="window.location.href='product-5.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-5/00.webp" alt="Клубника со сливками" loading="lazy">
+                </div>
+                <h3 class="product-title">Свеча «Клубника со сливками»</h3>
+                <p class="product-price">400 ₽</p>
+            </div>
+            <div class="product-card" data-category="candles" onclick="window.location.href='product-6.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-6/00.webp" alt="Пряный апельсин" loading="lazy">
+                </div>
+                <h3 class="product-title">Свеча «Пряный апельсин»</h3>
+                <p class="product-price">400 ₽</p>
+            </div>
+            <div class="product-card" data-category="candles" onclick="window.location.href='product-7.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-7/00.webp" alt="Лимон Лимонно-имбирный эликсир" loading="lazy">
+                </div>
+                <h3 class="product-title">Свеча «Лимон» Лимонно-имбирный эликсир</h3>
+                <p class="product-price">400 ₽</p>
+            </div>
+            <div class="product-card" data-category="toys" onclick="window.location.href='product-10.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-10/00.webp" alt="Барашек символ года 2027" loading="lazy">
+                </div>
+                <h3 class="product-title">Барашек 2027 из эпоксидной смолы</h3>
+                <p class="product-price">200 ₽</p>
+            </div>
+            <div class="product-card" data-category="toys" onclick="window.location.href='product-11.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-11/00.webp" alt="Барашек символ года 2027 с предсказанием" loading="lazy">
+                </div>
+                <h3 class="product-title">Барашек 2027 из эпоксидной смолы с предсказанием</h3>
+                <p class="product-price">200 ₽</p>
+            </div>
+            <div class="product-card" data-category="yarn" onclick="window.location.href='product-8.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-8/00.webp" alt="Пряжа ручного окрашивания фиолетово-желтая" loading="lazy">
+                </div>
+                <h3 class="product-title">Пряжа ручного окрашивания «Полынь»</h3>
+                <p class="product-price">1 000 ₽</p>
+            </div>
+            <div class="product-card" data-category="yarn" onclick="window.location.href='product-9.html'">
+                <div class="product-image-wrapper">
+                    <img src="product-9/00.webp" alt="Пряжа ручного окрашивания фуксия-лайм" loading="lazy">
+                </div>
+                <h3 class="product-title">Пряжа ручного окрашивания «Фуксия»</h3>
+                <p class="product-price">1 000 ₽</p>
             </div>
 
         </div>
@@ -84,53 +126,40 @@
         </div>
     </footer>
 
-    <!-- МОДАЛЬНОЕ ОКНО -->
     <div class="modal-overlay" id="orderModal">
         <div class="modal-content">
             <div class="modal-header">
                 <h3 id="modalTitle">Оформление заказа</h3>
-                <button class="modal-close" onclick="closeOrderModal()">×</button>
+                <button class="modal-close" onclick="closeOrderModal()">&times;</button>
             </div>
             <div class="modal-body">
                 <iframe id="yandexFormIframe" src="" frameborder="0"></iframe>
             </div>
         </div>
     </div>
-
     <script>
         function filterProducts(category, event) {
             document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
             event.target.classList.add('active');
 
-            const cards = document.querySelectorAll('.product-card');
-            cards.forEach(card => {
-                if (category === 'all' || card.dataset.category === category) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
+            document.querySelectorAll('.product-card').forEach(card => {
+                card.style.display = (category === 'all' || card.dataset.category === category) ? 'block' : 'none';
             });
         }
 
         function openOrderModal(productName, productId) {
             const modal = document.getElementById('orderModal');
-            const title = document.getElementById('modalTitle');
-            const iframe = document.getElementById('yandexFormIframe');
-
-            title.textContent = 'Вы заказываете: ' + productName;
-
+            document.getElementById('modalTitle').textContent = 'Вы заказываете: ' + productName;
             const baseUrl = "https://forms.yandex.ru/u/6affc43928697bf2845447a7/?iframe=1";
-            const nameParam = "&answer_short_text_9008994401604016=" + encodeURIComponent(productName);
-            const idParam = "&answer_short_text_9008994404244940=" + encodeURIComponent(productId);
-
-            iframe.src = baseUrl + nameParam + idParam;
+            document.getElementById('yandexFormIframe').src = baseUrl
+                + "&answer_short_text_9008994401604016=" + encodeURIComponent(productName)
+                + "&answer_short_text_9008994404244940=" + encodeURIComponent(productId);
             modal.classList.add('active');
         }
 
         function closeOrderModal() {
             const modal = document.getElementById('orderModal');
-            const iframe = document.getElementById('yandexFormIframe');
-            iframe.src = ""; 
+            document.getElementById('yandexFormIframe').src = "";
             modal.classList.remove('active');
         }
 
@@ -138,6 +167,5 @@
             if (e.target === this) closeOrderModal();
         });
     </script>
-
 </body>
 </html>

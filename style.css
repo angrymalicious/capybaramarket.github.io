@@ -152,3 +152,11 @@ footer { padding: 60px 20px; text-align: center; background-color: var(--bg-card
         grid-template-columns: repeat(3, 1fr); /* На телефонах 3 в ряд */
     }
 }
+
+
+.description .sku {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+.description .sku a { text-decoration: underline; text-underline-offset: 3px; }

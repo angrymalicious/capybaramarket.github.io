@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Барашек 2027 из эпоксидной смолы | Capybara Market</title>
+    <meta name="description" content="Барашек из эпоксидной смолы — это стильное и оригинальное украшение для ёлки, которое станет прекрасным символом Нового года 2027.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Capybara</a>
+        <div class="nav-links">
+            <a href="index.html">&larr; В каталог</a>
+        </div>
+    </header>
+
+    <main class="product-page">
+        <div class="product-gallery">
+            <img src="product-10/00.webp" alt="Барашек символ года 2027" class="main-image" id="mainImage">
+
+            <div class="thumbnail-list">
+                <img src="product-10/00.webp" onclick="changeImage(this)" class="active" alt="Барашек символ года 2027" loading="lazy">
+                <img src="product-10/01.webp" onclick="changeImage(this)" alt="Барашек символ года 2027 — фото 2" loading="lazy">
+                <img src="product-10/02.webp" onclick="changeImage(this)" alt="Барашек символ года 2027 — фото 3" loading="lazy">
+                <img src="product-10/03.webp" onclick="changeImage(this)" alt="Барашек символ года 2027 — фото 4" loading="lazy">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1>Барашек 2027 из эпоксидной смолы</h1>
+            <div class="price">200 ₽</div>
+
+            <div class="description">
+                <p>Барашек из эпоксидной смолы — это стильное и оригинальное украшение для ёлки, которое станет прекрасным символом Нового года 2027.</p>
+                <p>Фигурка барашка выполнена из прочной и блестящей эпоксидной смолы, ручная работа. Этот милый барашек станет прекрасным дополнением к вашей новогодней коллекции и подарит ощущение волшебства и праздника.</p>
+                <ul>
+                    <li>Материал: эпоксидная смола</li>
+                    <li>Диаметр: 9 см</li>
+                    <li>Ширина: 6,5 см</li>
+                    <li>Тип украшения: подвеска</li>
+                    <li>Форма: баран</li>
+                    <li>Декоративные элементы: блёстки</li>
+                    <li>Цвет: белый, прозрачный, глянцевое золото</li>
+                    <li>Комплектация: барашек, верёвочка, открытка, транспортировочная коробка</li>
+                    <li>Страна производства: Россия</li>
+                </ul>
+                <p class="sku">Артикул на Wildberries: <a href="https://www.wildberries.ru/catalog/1580319565/detail.aspx" target="_blank" rel="noopener">1580319565</a></p>
+            </div>
+
+            <button onclick="openOrderModal('Барашек 2027 из эпоксидной смолы', 'product-10')" class="btn-primary">Заказать</button>
+        </div>
+    </main>
+
+    <footer id="contacts">
+        <p>© 2024 Capybara Market. Сделано с любовью.</p>
+        <div class="social-links">
+            <a href="https://t.me/lavkacapybara">Telegram</a>
+            <a href="https://vk.ru/lavkacapybara">ВКонтакте</a>
+            <a href="https://max.ru/join/1gwFimeWwRdnX3jpo48lV1lxuwVzD711n7HqcwUzPhc">MAX</a>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Оформление заказа</h3>
+                <button class="modal-close" onclick="closeOrderModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="yandexFormIframe" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+    <script>
+        function changeImage(element) {
+            document.getElementById('mainImage').src = element.src;
+            document.querySelectorAll('.thumbnail-list img').forEach(img => img.classList.remove('active'));
+            element.classList.add('active');
+        }
+
+        function openOrderModal(productName, productId) {
+            const modal = document.getElementById('orderModal');
+            document.getElementById('modalTitle').textContent = 'Вы заказываете: ' + productName;
+            const baseUrl = "https://forms.yandex.ru/u/6affc43928697bf2845447a7/?iframe=1";
+            document.getElementById('yandexFormIframe').src = baseUrl
+                + "&answer_short_text_9008994401604016=" + encodeURIComponent(productName)
+                + "&answer_short_text_9008994404244940=" + encodeURIComponent(productId);
+            modal.classList.add('active');
+        }
+
+        function closeOrderModal() {
+            const modal = document.getElementById('orderModal');
+            document.getElementById('yandexFormIframe').src = "";
+            modal.classList.remove('active');
+        }
+
+        document.getElementById('orderModal').addEventListener('click', function(e) {
+            if (e.target === this) closeOrderModal();
+        });
+    </script>
+</body>
+</html>

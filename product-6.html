@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Свеча «Пряный апельсин» | Capybara Market</title>
+    <meta name="description" content="Ароматическая свеча «Пряный апельсин» — результат тщательной ручной работы мастера. Свеча наполнена ароматом «Пряный апельсин». Аромат создаёт атмосферу уюта и гармонии.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Capybara</a>
+        <div class="nav-links">
+            <a href="index.html">&larr; В каталог</a>
+        </div>
+    </header>
+
+    <main class="product-page">
+        <div class="product-gallery">
+            <img src="product-6/00.webp" alt="Пряный апельсин" class="main-image" id="mainImage">
+
+            <div class="thumbnail-list">
+                <img src="product-6/00.webp" onclick="changeImage(this)" class="active" alt="Пряный апельсин" loading="lazy">
+                <img src="product-6/01.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 2" loading="lazy">
+                <img src="product-6/02.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 3" loading="lazy">
+                <img src="product-6/03.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 4" loading="lazy">
+                <img src="product-6/04.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 5" loading="lazy">
+                <img src="product-6/05.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 6" loading="lazy">
+                <img src="product-6/06.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 7" loading="lazy">
+                <img src="product-6/07.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 8" loading="lazy">
+                <img src="product-6/08.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 9" loading="lazy">
+                <img src="product-6/09.webp" onclick="changeImage(this)" alt="Пряный апельсин — фото 10" loading="lazy">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1>Свеча «Пряный апельсин»</h1>
+            <div class="price">400 ₽</div>
+
+            <div class="description">
+                <p>Ароматическая свеча «Пряный апельсин» — результат тщательной ручной работы мастера. Свеча наполнена ароматом «Пряный апельсин». Аромат создаёт атмосферу уюта и гармонии.</p>
+                <p>Гипсовый стакан, раскрашенный вручную, станет самодостаточной деталью интерьера. Свеча долго горит, наполняя пространство мягким светом и согревающим запахом.</p>
+                <p>Эта вещь идеально дополнит праздничный стол, станет стильным элементом декора или оригинальным подарком. Универсальный дизайн и натуральные компоненты делают её подходящей для любого помещения.</p>
+                <ul>
+                    <li>Аромат: Пряный апельсин</li>
+                    <li>Высота: 6 см</li>
+                    <li>Ширина: 8 см</li>
+                    <li>Тип свечи: ароматическая, контейнерная</li>
+                    <li>Цвет: оранжевый</li>
+                    <li>Комплектация: подсвечник с крышкой, транспортировочная коробка</li>
+                    <li>Страна производства: Россия</li>
+                </ul>
+                <p class="sku">Артикул на Wildberries: <a href="https://www.wildberries.ru/catalog/724548814/detail.aspx" target="_blank" rel="noopener">724548814</a></p>
+            </div>
+
+            <button onclick="openOrderModal('Свеча «Пряный апельсин»', 'product-6')" class="btn-primary">Заказать</button>
+        </div>
+    </main>
+
+    <footer id="contacts">
+        <p>© 2024 Capybara Market. Сделано с любовью.</p>
+        <div class="social-links">
+            <a href="https://t.me/lavkacapybara">Telegram</a>
+            <a href="https://vk.ru/lavkacapybara">ВКонтакте</a>
+            <a href="https://max.ru/join/1gwFimeWwRdnX3jpo48lV1lxuwVzD711n7HqcwUzPhc">MAX</a>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Оформление заказа</h3>
+                <button class="modal-close" onclick="closeOrderModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="yandexFormIframe" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+    <script>
+        function changeImage(element) {
+            document.getElementById('mainImage').src = element.src;
+            document.querySelectorAll('.thumbnail-list img').forEach(img => img.classList.remove('active'));
+            element.classList.add('active');
+        }
+
+        function openOrderModal(productName, productId) {
+            const modal = document.getElementById('orderModal');
+            document.getElementById('modalTitle').textContent = 'Вы заказываете: ' + productName;
+            const baseUrl = "https://forms.yandex.ru/u/6affc43928697bf2845447a7/?iframe=1";
+            document.getElementById('yandexFormIframe').src = baseUrl
+                + "&answer_short_text_9008994401604016=" + encodeURIComponent(productName)
+                + "&answer_short_text_9008994404244940=" + encodeURIComponent(productId);
+            modal.classList.add('active');
+        }
+
+        function closeOrderModal() {
+            const modal = document.getElementById('orderModal');
+            document.getElementById('yandexFormIframe').src = "";
+            modal.classList.remove('active');
+        }
+
+        document.getElementById('orderModal').addEventListener('click', function(e) {
+            if (e.target === this) closeOrderModal();
+        });
+    </script>
+</body>
+</html>
